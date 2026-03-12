@@ -1,0 +1,10 @@
+streamlit==1.32.0
+yfinance==0.2.37
+pandas==2.2.1
+numpy==1.26.4
+scipy==1.13.0
+plotly==5.20.0
+networkx==3.3
+scikit-learn==1.4.2
+requests==2.31.0
+pytz==2024.1
